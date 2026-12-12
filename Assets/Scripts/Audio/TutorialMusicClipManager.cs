@@ -3,6 +3,9 @@ using System.Collections.Generic;
 using UnityEngine;
 using Random = System.Random;
 
+/// <summary>
+/// Generates and queues the music for the tutorial: the first chord progression with random tempo and rhythm changes.
+/// </summary>
 public class TutorialMusicClipManager : MonoBehaviour
 {
     [Serializable]

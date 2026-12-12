@@ -1,5 +1,8 @@
 ﻿using UnityEngine;
 
+/// <summary>
+/// Animator state behaviour that reports its state name to the AnimatorStateObserver on the same GameObject.
+/// </summary>
 public class NotifyAnimatorStateChange : StateMachineBehaviour
 {
     [SerializeField] private string animatorState = "IdleIn";

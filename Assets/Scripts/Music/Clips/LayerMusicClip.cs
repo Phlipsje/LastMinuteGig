@@ -1,6 +1,9 @@
 ﻿using System;
 using UnityEngine;
 
+/// <summary>
+/// Additional audio that can be played on top of the percussion of a MusicClip.
+/// </summary>
 [Serializable]
 public class LayerMusicClip
 {

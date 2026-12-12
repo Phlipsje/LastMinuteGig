@@ -2,6 +2,10 @@
 using System.Linq;
 using UnityEngine;
 
+/// <summary>
+/// Plays queued MusicClips back to back, scheduling their percussion and layer audio on the DSP clock.
+/// Raises events when a clip is queued and when it is scheduled to play.
+/// </summary>
 public class MusicMixer : MonoBehaviour
 {
     public delegate void ClipScheduledHandler(MusicClip scheduledClip, double startingTime);

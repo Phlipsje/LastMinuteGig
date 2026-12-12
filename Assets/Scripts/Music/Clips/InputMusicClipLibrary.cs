@@ -1,6 +1,9 @@
 ﻿using UnityEngine;
 using Random = System.Random;
 
+/// <summary>
+/// ScriptableObject holding all input clips, with lookups by instrument and chord or by name.
+/// </summary>
 public class InputMusicClipLibrary : ScriptableObject
 {
     [SerializeField] private InputMusicClip[] inputMusicClips;

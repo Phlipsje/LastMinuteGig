@@ -3,6 +3,9 @@ using System.Collections;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
+/// <summary>
+/// Main menu: starts the protocol (through the tutorial if it has not been played yet) or replays the tutorial.
+/// </summary>
 public class MainMenuScreen : MonoBehaviour
 {
     private static int SHOW_HASH = Animator.StringToHash("Show");

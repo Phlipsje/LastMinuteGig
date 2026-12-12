@@ -3,6 +3,10 @@ using System.Collections;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
+/// <summary>
+/// Controls the main protocol scene: plays a set number of songs with sequences in between,
+/// animates the stick figure (including bows) and returns to the main menu at the end.
+/// </summary>
 public class SustainedProtocolScreen : MonoBehaviour
 {
     private static int SHOW_INBETWEEN_HASH = Animator.StringToHash("ShowInbetween");

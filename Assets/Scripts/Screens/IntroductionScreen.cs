@@ -1,6 +1,9 @@
 ﻿using UnityEngine;
 using UnityEngine.SceneManagement;
 
+/// <summary>
+/// Loads the MainMenu scene once the intro animation has finished.
+/// </summary>
 public class IntroductionScreen : MonoBehaviour
 {
     [SerializeField] private AnimatorStateObserver animatorStateObserver;

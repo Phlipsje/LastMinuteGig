@@ -3,6 +3,9 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
+/// <summary>
+/// Animates the stick figure guitarist: rocks to the tempo, changes chord with each clip and strums when the button is pressed.
+/// </summary>
 public class StickFigure : MonoBehaviour
 {
     private static int ROCK_HASH = Animator.StringToHash("Rock");

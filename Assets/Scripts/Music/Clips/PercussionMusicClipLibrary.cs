@@ -3,6 +3,9 @@ using System.Collections.Generic;
 using UnityEngine;
 using Random = System.Random;
 
+/// <summary>
+/// ScriptableObject holding all percussion clips, with lookups by tempo and/or rhythm.
+/// </summary>
 public class PercussionMusicClipLibrary : ScriptableObject
 {
     [SerializeField] private PercussionMusicClip[] percussionMusicClips;

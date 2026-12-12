@@ -3,6 +3,9 @@ using System.Collections;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
+/// <summary>
+/// Controls the tutorial scene: steps through the tutorial texts and animations, plays the tutorial music and offers a skip button.
+/// </summary>
 public class SustainedProtocolTutorialScreen : MonoBehaviour
 {
     private static int NEXT_STEP_HASH = Animator.StringToHash("NextStep");

@@ -2,6 +2,9 @@
 using System.Collections.Generic;
 using UnityEngine;
 
+/// <summary>
+/// Plays a song in the main protocol: queues all of its clip sets in the MusicMixer and collects the player's results per clip.
+/// </summary>
 public class MusicClipManager : MonoBehaviour
 {
     public delegate void SequenceEndedHandler();

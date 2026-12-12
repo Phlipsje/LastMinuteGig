@@ -5,6 +5,9 @@ using UnityEngine.UI;
 
 using Random = System.Random;
 
+/// <summary>
+/// Asks for a username on first launch (stored in PlayerPrefs with a random suffix), then loads the Intro scene.
+/// </summary>
 public class UsernameScreen : MonoBehaviour
 {
     [SerializeField] private TMP_InputField usernameField;

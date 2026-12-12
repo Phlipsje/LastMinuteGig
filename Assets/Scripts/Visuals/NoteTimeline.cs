@@ -2,6 +2,9 @@
 using UnityEngine;
 using UnityEngine.UI;
 
+/// <summary>
+/// Scrolling timeline that shows each queued clip as a bar and marks tempo and rhythm changes.
+/// </summary>
 public class NoteTimeline : MonoBehaviour
 {
     [SerializeField] private RectTransform noteLine;

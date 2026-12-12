@@ -1,6 +1,9 @@
 ﻿using System.Collections.Generic;
 using UnityEngine;
 
+/// <summary>
+/// Tracks which animator states are active, using heartbeats from NotifyAnimatorStateChange, and raises events when states are entered or exited.
+/// </summary>
 public class AnimatorStateObserver : MonoBehaviour
 {
     public delegate void AnimatorStateChangedHandler(string state);

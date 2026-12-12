@@ -3,6 +3,10 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
+/// <summary>
+/// Records the player's button presses during playback and checks them against input windows built from each clip's ButtonTimings.
+/// Raises ClipInputFinalizedEvent with the results when a clip ends.
+/// </summary>
 public class MusicClipInputManager : MonoBehaviour
 {
     internal class InputWindow

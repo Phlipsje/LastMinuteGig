@@ -1,5 +1,8 @@
 ﻿using UnityEngine;
 
+/// <summary>
+/// Plays an audio clip while this GameObject is enabled, optionally fading it out after a delay.
+/// </summary>
 public class PlaySoundOnEnable : MonoBehaviour
 {
     [SerializeField] private AudioClip audioClip;

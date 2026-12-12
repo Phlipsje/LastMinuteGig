@@ -1,6 +1,9 @@
 ﻿using System;
 using UnityEngine;
 
+/// <summary>
+/// A point in a clip (0-1 of its duration) at which a specific button is expected to be pressed.
+/// </summary>
 [Serializable]
 public struct ButtonTiming
 {

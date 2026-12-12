@@ -2,6 +2,9 @@
 using UnityEngine.EventSystems;
 using UnityEngine.UI;
 
+/// <summary>
+/// The on-screen button the player presses to play along. Plays the current chord sounds and raises ButtonSelectedEvent.
+/// </summary>
 public class InstrumentButton : MonoBehaviour, IPointerEnterHandler, IPointerExitHandler, IPointerDownHandler, IPointerUpHandler
 {
     public bool Interactable = true;

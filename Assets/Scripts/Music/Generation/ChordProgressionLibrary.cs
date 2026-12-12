@@ -4,6 +4,9 @@ using System.Linq;
 
 using Random = System.Random;
 
+/// <summary>
+/// ScriptableObject holding all chord progressions to choose from.
+/// </summary>
 public class ChordProgressionLibrary : ScriptableObject
 {
     [SerializeField] private ChordProgression[] chordProgressions;

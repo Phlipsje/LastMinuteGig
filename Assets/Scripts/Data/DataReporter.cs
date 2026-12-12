@@ -7,6 +7,10 @@ using System.Net.Http;
 using System;
 using System.Linq;
 
+/// <summary>
+/// Buffers logged events and periodically uploads them, tagged with the username, to a remote server.
+/// Events that fail to upload are kept in a local buffer file.
+/// </summary>
 public class DataReporter : MonoBehaviour {
     public const string APP_ID = "510cdc74-531e-40f0-aceb-540f4831e4fb";
     private const string REMOTE_IP = "84.105.24.252";

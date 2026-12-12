@@ -2,6 +2,10 @@
 using System.Collections.Generic;
 using UnityEngine;
 
+/// <summary>
+/// The player's input for one MusicClip: button press times and per-window results.
+/// MercuryDistance gives a score for how different the press timings of two results are.
+/// </summary>
 [Serializable]
 public class MusicClipResults
 {

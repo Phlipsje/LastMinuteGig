@@ -1,4 +1,8 @@
-﻿public class MusicClip
+﻿/// <summary>
+/// One segment of a song: a percussion clip, the input clip the player plays along with, and optional layer clips.
+/// Its duration is taken from the percussion clip.
+/// </summary>
+public class MusicClip
 {
     private static int idCounter = 0;
 

@@ -1,5 +1,8 @@
 ﻿using UnityEngine;
 
+/// <summary>
+/// ScriptableObject holding all layer clips, with lookups by instrument and chord or by name.
+/// </summary>
 public class LayerMusicClipLibrary : ScriptableObject
 {
     [SerializeField] private LayerMusicClip[] layerMusicClips;

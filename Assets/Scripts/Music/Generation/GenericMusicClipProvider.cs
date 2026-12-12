@@ -3,6 +3,10 @@ using System.Collections.Generic;
 using UnityEngine;
 using Random = System.Random;
 
+/// <summary>
+/// Creates a first clip set with a random key, tempo, rhythm and chord progression, then changes one musical aspect per set.
+/// The first sets use a fixed mix of calibration changes; choosing changes based on results is not implemented yet.
+/// </summary>
 public class GenericMusicClipProvider : IMusicClipSetProvider
 {
     public const int CALIBRATION_COUNT = 15;

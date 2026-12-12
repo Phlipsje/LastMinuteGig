@@ -2,6 +2,9 @@
 using UnityEngine;
 using Random = System.Random;
 
+/// <summary>
+/// Rotates a spotlight between preset orientations at random intervals.
+/// </summary>
 public class MoveSpotlight : MonoBehaviour
 {
     [SerializeField] public bool Move = false;

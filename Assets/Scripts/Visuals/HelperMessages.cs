@@ -3,6 +3,9 @@ using System.Collections;
 using TMPro;
 using UnityEngine;
 
+/// <summary>
+/// Shows hint messages in the tutorial when the player has not pressed the button for a while.
+/// </summary>
 public class HelperMessages : MonoBehaviour
 {
     private static int SHOW_HASH = Animator.StringToHash("Show");

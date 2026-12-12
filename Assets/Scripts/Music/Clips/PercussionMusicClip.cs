@@ -1,6 +1,9 @@
 ﻿using System;
 using UnityEngine;
 
+/// <summary>
+/// Backing track with a tempo and rhythm. ButtonTimings define when the player is expected to press a button.
+/// </summary>
 [Serializable]
 public class PercussionMusicClip
 {
