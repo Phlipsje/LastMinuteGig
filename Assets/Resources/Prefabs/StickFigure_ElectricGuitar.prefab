@@ -102,7 +102,6 @@ GameObject:
   m_Component:
   - component: {fileID: 8428414894882722931}
   - component: {fileID: 8522331765694011644}
-  - component: {fileID: 4667067461087112626}
   - component: {fileID: 4193676941469882379}
   - component: {fileID: 8076236837172566412}
   m_Layer: 8
@@ -178,18 +177,6 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
---- !u!114 &4667067461087112626
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 828974549053364792}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: afb6404781555c04b94d057ffb3676d5, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
 --- !u!114 &4193676941469882379
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -343,7 +330,6 @@ GameObject:
   m_Component:
   - component: {fileID: 4443502403763497255}
   - component: {fileID: 9032622830092633009}
-  - component: {fileID: 2562941835716471163}
   - component: {fileID: 1729466363208430017}
   m_Layer: 8
   m_Name: Body
@@ -418,18 +404,6 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
---- !u!114 &2562941835716471163
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1624303298792325504}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: afb6404781555c04b94d057ffb3676d5, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
 --- !u!114 &1729466363208430017
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -461,7 +435,6 @@ GameObject:
   m_Component:
   - component: {fileID: 5326290678538028068}
   - component: {fileID: 3217225171534602960}
-  - component: {fileID: 6706038182334942401}
   - component: {fileID: 6686427207478614132}
   m_Layer: 8
   m_Name: RightArm
@@ -536,18 +509,6 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
---- !u!114 &6706038182334942401
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1786117592749124560}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: afb6404781555c04b94d057ffb3676d5, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
 --- !u!114 &6686427207478614132
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -609,7 +570,6 @@ GameObject:
   m_Component:
   - component: {fileID: 3803869630441068839}
   - component: {fileID: 9107364336489562291}
-  - component: {fileID: 7021334544899320010}
   - component: {fileID: 5940527906578467681}
   m_Layer: 8
   m_Name: LeftShin
@@ -684,18 +644,6 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
---- !u!114 &7021334544899320010
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1851316565172969563}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: afb6404781555c04b94d057ffb3676d5, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
 --- !u!114 &5940527906578467681
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -726,7 +674,6 @@ GameObject:
   m_Component:
   - component: {fileID: 4634676273242608664}
   - component: {fileID: 7343390285978236134}
-  - component: {fileID: 4113731357420621563}
   - component: {fileID: 8502780048538126371}
   m_Layer: 8
   m_Name: LeftForearm
@@ -800,18 +747,6 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
---- !u!114 &4113731357420621563
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2329152997334040829}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: afb6404781555c04b94d057ffb3676d5, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
 --- !u!114 &8502780048538126371
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -935,7 +870,6 @@ GameObject:
   m_Component:
   - component: {fileID: 3200612158993207012}
   - component: {fileID: 744937332664653403}
-  - component: {fileID: 4283703698771485538}
   - component: {fileID: 1647625867050562878}
   m_Layer: 8
   m_Name: Head
@@ -1010,18 +944,6 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
---- !u!114 &4283703698771485538
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 4650892550804116954}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: afb6404781555c04b94d057ffb3676d5, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
 --- !u!114 &1647625867050562878
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1083,7 +1005,6 @@ GameObject:
   m_Component:
   - component: {fileID: 5288156529881014390}
   - component: {fileID: 1478021747448613499}
-  - component: {fileID: 7818485527924653320}
   - component: {fileID: 5684769838677654300}
   m_Layer: 8
   m_Name: RightHand
@@ -1157,18 +1078,6 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
---- !u!114 &7818485527924653320
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 6051687513115859675}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: afb6404781555c04b94d057ffb3676d5, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
 --- !u!114 &5684769838677654300
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1535,7 +1444,6 @@ GameObject:
   m_Component:
   - component: {fileID: 4763303309775901181}
   - component: {fileID: 28430289649667256}
-  - component: {fileID: 1217472323798787453}
   - component: {fileID: 3557404563555559606}
   m_Layer: 8
   m_Name: RightForearm
@@ -1610,18 +1518,6 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
---- !u!114 &1217472323798787453
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 8322482879707856163}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: afb6404781555c04b94d057ffb3676d5, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
 --- !u!114 &3557404563555559606
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1652,7 +1548,6 @@ GameObject:
   m_Component:
   - component: {fileID: 2194824413014504609}
   - component: {fileID: 206938882321069600}
-  - component: {fileID: 8971247359656563667}
   - component: {fileID: 9084471552781821598}
   m_Layer: 8
   m_Name: RightShin
@@ -1727,18 +1622,6 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
---- !u!114 &8971247359656563667
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 8644658027388003884}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: afb6404781555c04b94d057ffb3676d5, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
 --- !u!114 &9084471552781821598
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1769,7 +1652,6 @@ GameObject:
   m_Component:
   - component: {fileID: 7370319402454164524}
   - component: {fileID: 193436099551929336}
-  - component: {fileID: 2253020862100254820}
   - component: {fileID: 5992084827300608192}
   m_Layer: 8
   m_Name: RightLeg
@@ -1844,18 +1726,6 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
---- !u!114 &2253020862100254820
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 8665592671722442902}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: afb6404781555c04b94d057ffb3676d5, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
 --- !u!114 &5992084827300608192
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1886,7 +1756,6 @@ GameObject:
   m_Component:
   - component: {fileID: 4636332246816715520}
   - component: {fileID: 8479106208785643415}
-  - component: {fileID: 6185923962387750069}
   - component: {fileID: 2417546917387194726}
   m_Layer: 8
   m_Name: LeftHand
@@ -1961,18 +1830,6 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
---- !u!114 &6185923962387750069
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 8783873446201317606}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: afb6404781555c04b94d057ffb3676d5, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
 --- !u!114 &2417546917387194726
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2003,7 +1860,6 @@ GameObject:
   m_Component:
   - component: {fileID: 5236751713154690049}
   - component: {fileID: 5451208705125414934}
-  - component: {fileID: 7458297792308673875}
   - component: {fileID: 5918876845924208971}
   m_Layer: 8
   m_Name: LeftLeg
@@ -2078,18 +1934,6 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
---- !u!114 &7458297792308673875
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 9202678736427156481}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: afb6404781555c04b94d057ffb3676d5, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
 --- !u!114 &5918876845924208971
 MonoBehaviour:
   m_ObjectHideFlags: 0
